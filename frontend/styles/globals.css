@@ -1,0 +1,33 @@
+:root{
+	--bg:#0f1724;
+	--card:#0b1220;
+	--muted:#9aa4b2;
+	--accent:#06b6d4;
+	--accent-2:#7c3aed;
+	--glass: rgba(255,255,255,0.04);
+}
+html, body, #__next { height: 100%; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: linear-gradient(180deg, #071029 0%, #071c2a 100%); color:#e6eef6; }
+input { padding: 10px 12px; border-radius:6px; border:1px solid rgba(255,255,255,0.06); background:var(--glass); color:inherit }
+button { padding: 10px 14px; border-radius:6px; border:0; cursor:pointer }
+.app-root{ display:flex; flex-direction:column; min-height:100vh }
+.topbar{ padding:24px 28px; border-bottom:1px solid rgba(255,255,255,0.03); background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent); }
+.topbar h1{ margin:0; font-size:20px }
+.topbar .subtitle{ margin:4px 0 0 0; color:var(--muted); font-size:13px }
+.container{ width:100%; max-width:1000px; margin:28px auto; padding:0 20px 60px }
+.card{ background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:18px; border-radius:10px; margin-bottom:16px; box-shadow: 0 6px 18px rgba(2,6,23,0.6) }
+.row{ display:flex; gap:12px; align-items:center }
+.input{ flex:1 }
+.btn{ background:transparent; color:var(--accent); border:1px solid rgba(255,255,255,0.06); padding:10px 14px; border-radius:8px }
+.btn.primary{ background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:#06121a; font-weight:600; border:0 }
+.muted{ color:var(--muted); margin-top:8px }
+.results{ min-height:140px }
+.results-grid{ display:grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap:12px; margin-top:12px }
+.result-card{ padding:12px; background: rgba(255,255,255,0.02); border-radius:8px; border:1px solid rgba(255,255,255,0.03) }
+.result-row{ display:flex; justify-content:space-between; align-items:center; gap:12px }
+.result-path{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', monospace; font-size:13px; color:#dff6ff }
+.result-meta{ font-weight:700; color:var(--accent) }
+.similarity-bar{ height:8px; background: rgba(255,255,255,0.03); border-radius:6px; margin-top:8px }
+.similarity-fill{ height:100%; background: linear-gradient(90deg,var(--accent),var(--accent-2)); border-radius:6px }
+.small{ font-size:12px }
+.footer{ margin-top:auto; padding:18px 28px; color:var(--muted); font-size:13px }

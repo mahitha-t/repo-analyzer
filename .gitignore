@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+pip-wheel-metadata/
+build/
+dist/
+env/
+venv/
+.venv/
+.env
+
+# Backend data and artifacts
+/backend/app/data/
+*.npy
+*.faiss
+*.index
+
+# Node / Next.js
+node_modules/
+/frontend/node_modules/
+/frontend/.next/
+/frontend/.env.local
+/frontend/.env
+
+# Docker
+docker-compose.override.yml
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Logs and reports
+*.log
+coverage/
+htmlcov/
+
+# Misc
+.pytest_cache/
+__pypackages__/
+frontend/node_modules/
